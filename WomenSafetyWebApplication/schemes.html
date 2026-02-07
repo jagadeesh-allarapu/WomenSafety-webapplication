@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Government Schemes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: left;
+    }
+    table th {
+      background-color: #4CAF50;
+      color: white;
+    }
+    table tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    table tr:hover {
+      background-color: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Government Schemes for Women and Children</h1>
+  </header>
+  <div class="container">
+    <label for="domain">Select a Scheme Domain:</label>
+    <select id="domain" onchange="showDescription()">
+      <option value="" disabled selected>Choose a domain...</option>
+      <option value="health">Health</option>
+      <option value="education">Education</option>
+      <option value="safety">Safety</option>
+      <option value="employment">Employment</option>
+      <option value="nutrition">Nutrition</option>
+      <option value="housing">Housing</option>
+      <option value="skill_development">Skill Development</option>
+    </select>
+
+    <label for="description">Domain Description:</label>
+    <textarea id="description" rows="4" readonly></textarea>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Scheme Name</th>
+          <th>Target Group</th>
+          <th>Domain</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Beti Bachao Beti Padhao</td>
+          <td>Women</td>
+          <td>Education</td>
+          <td>Aims to improve child sex ratio and promote education among girls.</td>
+        </tr>
+        <tr>
+          <td>Janani Suraksha Yojana</td>
+          <td>Women</td>
+          <td>Health</td>
+          <td>Promotes institutional deliveries to reduce maternal mortality.</td>
+        </tr>
+        <tr>
+          <td>POSHAN Abhiyaan</td>
+          <td>Women & Children</td>
+          <td>Nutrition</td>
+          <td>Targets malnutrition among women and children.</td>
+        </tr>
+        <tr>
+          <td>One Stop Centre Scheme</td>
+          <td>Women</td>
+          <td>Safety</td>
+          <td>Provides support to women affected by violence.</td>
+        </tr>
+        <tr>
+          <td>Pradhan Mantri Matru Vandana Yojana</td>
+          <td>Women</td>
+          <td>Health</td>
+          <td>Provides financial assistance for pregnant and lactating women.</td>
+        </tr>
+        <tr>
+          <td>Sukanya Samriddhi Yojana</td>
+          <td>Girls</td>
+          <td>Education</td>
+          <td>A savings scheme to ensure a bright future for girl children.</td>
+        </tr>
+        <tr>
+          <td>Mahila Shakti Kendra</td>
+          <td>Women</td>
+          <td>Skill Development</td>
+          <td>Empowers rural women through skill development and education.</td>
+        </tr>
+        <tr>
+          <td>Ujjwala Scheme</td>
+          <td>Women</td>
+          <td>Health</td>
+          <td>Provides free LPG connections to women from Below Poverty Line families.</td>
+        </tr>
+        <tr>
+          <td>Swadhar Greh</td>
+          <td>Women</td>
+          <td>Housing</td>
+          <td>Offers shelter and support to women in distress.</td>
+        </tr>
+        <tr>
+          <td>National Creche Scheme</td>
+          <td>Children</td>
+          <td>Safety</td>
+          <td>Provides day-care facilities for working mothers.</td>
+        </tr>
+        <tr>
+          <td>Kishori Shakti Yojana</td>
+          <td>Adolescent Girls</td>
+          <td>Nutrition</td>
+          <td>Improves the nutritional and health status of adolescent girls.</td>
+        </tr>
+        <tr>
+          <td>STEP (Support to Training and Employment Programme)</td>
+          <td>Women</td>
+          <td>Employment</td>
+          <td>Enhances skills of women for employment in various sectors.</td>
+        </tr>
+        <tr>
+          <td>Integrated Child Development Services (ICDS)</td>
+          <td>Women & Children</td>
+          <td>Nutrition</td>
+          <td>Provides food, preschool education, and healthcare.</td>
+        </tr>
+        <tr>
+          <td>Mahila E-Haat</td>
+          <td>Women</td>
+          <td>Employment</td>
+          <td>An online platform for women entrepreneurs to showcase their products.</td>
+        </tr>
+        <tr>
+          <td>Rashtriya Mahila Kosh</td>
+          <td>Women</td>
+          <td>Employment</td>
+          <td>Provides microfinance to women entrepreneurs.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <script>
+    const descriptions = {
+      health: "Schemes under health focus on providing medical care, maternal health services, and promoting wellness among women and children.",
+      education: "Education schemes aim to enhance literacy, encourage higher education, and provide scholarships for girls.",
+      safety: "Safety schemes focus on protecting women and children from violence and abuse, providing shelters, and legal assistance.",
+      employment: "These schemes promote job opportunities, entrepreneurship, and financial independence for women.",
+      nutrition: "Nutrition schemes aim to address malnutrition and promote healthy dietary practices among women and children.",
+      housing: "Housing schemes provide affordable living options and assistance for women and children.",
+      skill_development: "Skill development schemes focus on training women to enhance their employability and entrepreneurship skills."
+    };
+
+    function showDescription() {
+      const domain = document.getElementById('domain').value;
+      const descriptionArea = document.getElementById('description');
+      descriptionArea.value = descriptions[domain] || '';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ .heading{
+    color:rgb(230, 37, 185);
+   
+    
+ }
+ .container-d{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    width: 100%;
+    border: 3px solid white;
+    font-size: 1rem;
+    
+ }
+.navbar ul{
+   list-style-type: none ;
+   ;
+   overflow: hidden;
+   display: flex;
+   justify-content: space-evenly;
+
+ }
+.navbar a{
+   color:rgb(16, 5, 119);
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+   font-size: x-large
+}
+.navbar a:hover{
+    background-color: rgb(240, 149, 214);
+    color: black;
+    border: 2px solid white;
+}
+.navbar li{
+    float: left;
+  
+
+}
+.navbar{
+    justify-content: space-around;
+}
+ .recom{
+    text-decoration: none;
+ }
+
+ section{
+    padding-top: 5px;
+ }
+ .container11{
+   height: 500px;
+   width: 100%;
+   overflow: scroll;
+   border: 2px solid white;
+   color:rgb(43, 12, 63);
+ }
+ .Safee{
+    display: flex;
+    justify-content: space-around;
+    background-color:rgb(255, 216, 210);
+    color: black;
+   
+  
+    
+ }
+ /* .set{
+    padding: 50px 30px   0 60px;
+    p
+ } */
+ .container{
+    padding: 35px 50px 0 60px;
+ }
+ .mapouter {
+    padding: 100px 60px 0 60px;
+ }
+ footer{
+    background-color: rgb(240, 179, 230);
+    height: 150px;
+    text-decoration: none;
+    
+
+
+ }
+ footer a{
+
+   text-decoration: none;
+ }
+ .li{
+  
+   list-style-type: none;
+}
+ .containerol{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+ }
+ .order{
+    display: flex;
+    justify-content: space-between;
+ }
+
+ .ooo{
+    display: flex;
+    justify-content: center;
+ }
+  .foot-two{
+    background-color: rgb(212, 103, 159);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 100%;
+  }
+  .registration{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  }
+.passive{
+   display: flex;
+   flex-direction: column;
+   width: 50%;
+   padding: 15px;
+   border: 2.8px solid skyblue;
+   border-radius: 5px;
+}
+input{
+   margin: 5px 0px;
+   height: 35px;
+   padding: 7px;
+   width: 90%;
+}
+button{
+   height: 35px;
+   margin: 5px 0px;
+   background-color: skyblue;
+   border: none;
+   border-radius: 5px;
+   color: #333;
+   width: 90%;
+
+}
+button:hover{
+   background-color: #333;
+   color: skyblue;
+}
+.containerp{
+   padding: 50px 30px 0 60px;
+}
+/* .container22{
+display: flex;align-items: center;
+justify-content: center;
+
+} */
+ section.contact{
+   background-image: url("stop\ voilence.jpg");
+ }
+ body{
+   background-image: url("mom.jpg");
+   background-size: contain;
+   background-repeat: no-repeat;
+   width:auto;
+   color: rgb(255, 255, 255);
+   height:100%
+ }
+ .container22{
+   color: rgb(0, 0, 0);
+   background-color:rgb(255, 216, 210);
+ }
+ .navigation{
+   border: 2px solid white;
+ }
+.heading{
+   
+}
+textarea {
+   height: 200px;
+   width: 90%;
+}

@@ -1,0 +1,47 @@
+/* Center align for the About header */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f9fb;
+}
+
+/* Style for About heading */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+    font-size: 2rem;
+}
+
+/* Center align images in one line with space around */
+.store {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px 0;
+}
+
+/* Style for images */
+.store img {
+    height: 700px;
+    width: 500px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Style for paragraph */
+p {
+    max-width: 800px;
+    text-align: justify;
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 20px;
+}
